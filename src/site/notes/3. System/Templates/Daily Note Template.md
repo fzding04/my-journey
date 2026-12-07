@@ -7,6 +7,7 @@
   <a href="/1-journaling/<% tp.date.now("YYYY-MM-DD", 1, tp.file.title, "YYYY-MM-DD") %>">Next Day</a> &gt;&gt;
 </h1>
 
+### My plan for the day:
 
 
 
