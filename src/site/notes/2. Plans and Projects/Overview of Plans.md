@@ -3,14 +3,9 @@
 ---
 
 
---- start-multi-column: Region 2  
-```column-settings  
-number of columns: 1
-```
-
 # [[2. Plans and Projects/STUFF I WANT\|STUFF I WANT]]
 
---- end-multi-column
+
 
 --- start-multi-column: Region1  
 ```column-settings  
@@ -34,12 +29,27 @@ number of columns: 2
 
 --- end-multi-column
 # My Current Goals
-- learn to pass better and be more fem
+### Overarching Goals
+- transitioning
+	- learn to pass better and be more fem
 	- semi related but get a fat ass in the new year
+- graduating + becoming independent
+- growing as a person
+	- becoming more emotionally consistent
+	- have greater direction
+	- learn to be able to just find stuff to do and also relax in pauses between things without needing stimulation at all times
+
+
+
+
+### What I need to do to get there
 - stay on top of work
-- learn to be able to just find stuff to do and also relax in pauses between things without needing stimulation at all times
-- have greater direction
-- be more emotionally consistent
+- exercise - 150 mins of moderate or 75 mins of high intensity exercise
+- add little things to get better with my psychological state
+	- morning blocks ✅
+	- evening blocks ✅
+	- deleted instagram and reddit ✅
+	- next?
 - learn a language? korean? chinese?
 
 

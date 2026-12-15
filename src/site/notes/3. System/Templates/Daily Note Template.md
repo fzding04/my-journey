@@ -8,9 +8,11 @@
 </h1>
 
 ### My plan for the day:
+- [ ] 
 
 
 
+### Journal Entry:
 
 
 

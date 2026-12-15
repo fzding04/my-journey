@@ -3,9 +3,8 @@
 ---
 
 ### Clothes
+- GIRLY SHOES
 - babydoll / slip?
-- tank tops
-- bras
 - booty shorts
 - longer sexy stockings
 - corset-y thing
@@ -14,7 +13,6 @@
 - mary janes? possibly not sure if i like them
 
 ### Make-up
-- foundation
 - pinker blush (possibly)
 
 ### Utilities
